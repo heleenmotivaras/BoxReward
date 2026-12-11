@@ -1,0 +1,25 @@
+[09-Dec-2026 16:45:45 Asia/Kolkata] PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'boxreward.rewards' doesn't exist in C:\xampp\htdocs\BoxReward\app\services\RewardService.php:22
+Stack trace:
+#0 C:\xampp\htdocs\BoxReward\app\services\RewardService.php(22): PDO->prepare('SELECT * FROM r...')
+#1 C:\xampp\htdocs\BoxReward\index.php(6): RewardService::active(NULL, 3)
+#2 {main}
+[09-Dec-2026 16:48:45 Asia/Kolkata] PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'boxreward.rewards' doesn't exist in C:\xampp\htdocs\BoxReward\app\services\RewardService.php:22
+Stack trace:
+#0 C:\xampp\htdocs\BoxReward\app\services\RewardService.php(22): PDO->prepare('SELECT * FROM r...')
+#1 C:\xampp\htdocs\BoxReward\index.php(6): RewardService::active(NULL, 3)
+#2 {main}
+[09-Dec-2026 16:48:45 Asia/Kolkata] PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'boxreward.rewards' doesn't exist in C:\xampp\htdocs\BoxReward\app\services\RewardService.php:22
+Stack trace:
+#0 C:\xampp\htdocs\BoxReward\app\services\RewardService.php(22): PDO->prepare('SELECT * FROM r...')
+#1 C:\xampp\htdocs\BoxReward\index.php(6): RewardService::active(NULL, 3)
+#2 {main}
+[09-Dec-2026 17:46:37 Asia/Kolkata] PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'boxreward.rewards' doesn't exist in C:\xampp\htdocs\BoxReward\app\services\RewardService.php:22
+Stack trace:
+#0 C:\xampp\htdocs\BoxReward\app\services\RewardService.php(22): PDO->prepare('SELECT * FROM r...')
+#1 C:\xampp\htdocs\BoxReward\index.php(6): RewardService::active(NULL, 3)
+#2 {main}
+[09-Dec-2026 17:46:45 Asia/Kolkata] PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'boxreward.rewards' doesn't exist in C:\xampp\htdocs\BoxReward\app\services\RewardService.php:22
+Stack trace:
+#0 C:\xampp\htdocs\BoxReward\app\services\RewardService.php(22): PDO->prepare('SELECT * FROM r...')
+#1 C:\xampp\htdocs\BoxReward\index.php(6): RewardService::active(NULL, 3)
+#2 {main}
